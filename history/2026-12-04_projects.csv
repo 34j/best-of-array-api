@@ -1,0 +1,24 @@
+,github_id,name,category,pypi_id,homepage,dependent_project_count,github_dependent_project_count,contributor_count,pypi_url,pypi_monthly_downloads,monthly_downloads,description,projectrank,show,projectrank_placing,labels,trending
+0,numpy/numpy,NumPy,backend,numpy,{},3752234.0,3752234.0,2214,https://pypi.org/project/numpy,1163905095.0,1163905095.0,,22,False,1,,
+1,pytorch/pytorch,PyTorch,backend,torch,{},894309.0,894309.0,7405,https://pypi.org/project/torch,55299020.0,55299020.0,,20,False,2,['noncpu'],
+2,dask/dask,Dask,backend,dask,{},81394.0,81394.0,661,https://pypi.org/project/dask,35015303.0,35015303.0,,18,False,2,['noncpu'],8.0
+3,jax-ml/jax,JAX,backend,jax,{},52551.0,52551.0,1203,https://pypi.org/project/jax,13626606.0,13626606.0,,17,False,2,['noncpu'],
+4,pydata/xarray,xarray,utility,xarray,{},47049.0,47049.0,716,https://pypi.org/project/xarray,12775953.0,12775953.0,,16,False,1,,7.0
+5,data-apis/array-api-compat,array-api-compat,core,array-api-compat,{},1115.0,1115.0,35,https://pypi.org/project/array-api-compat,3285942.0,3285942.0,,13,False,1,,
+6,cupy/cupy,CuPy,backend,cupy,{},8489.0,8489.0,501,https://pypi.org/project/cupy,25597.0,25597.0,,12,False,3,['noncpu'],4.0
+7,pydata/sparse,sparse,backend,sparse,{},2482.0,2482.0,79,https://pypi.org/project/sparse,1079021.0,1079021.0,,12,False,3,,6.0
+8,data-apis/array-api-extra,array-api-extra,core,array-api-extra,{},66.0,66.0,31,https://pypi.org/project/array-api-extra,168827.0,168827.0,,9,False,2,,
+9,scikit-hep/ragged,ragged,utility,ragged,{},77.0,77.0,6,https://pypi.org/project/ragged,85030.0,85030.0,,8,False,2,,5.0
+10,data-apis/array-api-strict,array-api-strict,core,array-api-strict,{},,,34,https://pypi.org/project/array-api-strict,101649.0,101649.0,,6,False,3,,
+11,ivy-llc/ivy,Ivy,backend,ivy,{},,,1485,https://pypi.org/project/ivy,5433.0,5433.0,,6,False,3,['noncpu'],
+12,helmholtz-analytics/heat,heat,ml,heat,{},82.0,82.0,76,https://pypi.org/project/heat,588.0,588.0,,6,False,1,,
+13,wilsonrljr/sysidentpy,SysIdentPy,ml,sysidentpy,{},30.0,30.0,21,https://pypi.org/project/sysidentpy,3990.0,3990.0,,6,False,1,,
+14,Quantco/ndonnx,ndonnx,backend,ndonnx,{},31.0,31.0,15,https://pypi.org/project/ndonnx,3384.0,3384.0,,5,False,3,['noncpu'],
+15,mdhaber/marray,marray,utility,marray,{},7.0,7.0,4,https://pypi.org/project/marray,12105.0,12105.0,,5,False,3,,
+16,34j/types-array-api,types-array-api,typing,types-array-api,{},,,3,https://pypi.org/project/types-array-api,21471.0,21471.0,,4,False,1,,
+17,34j/array-api-negative-index,array-api-negative-index,utility,array-api-negative-index,{},,,3,https://pypi.org/project/array-api-negative-index,3020.0,3020.0,,3,False,3,,
+18,data-apis/array-api,Array API standard,definition,,{},4.0,4.0,38,,,,,2,False,1,,
+19,mdhaber/mparray,mparray,backend,mparray,{},,,4,https://pypi.org/project/mparray,202.0,202.0,,2,False,3,"['verified', 'multiprec']",
+20,34j/numpy-flint-arb,numpy-flint-arb,backend,numpy-flint-arb,{},,,3,https://pypi.org/project/numpy-flint-arb,212.0,212.0,,2,False,3,"['verified', 'multiprec']",
+21,data-apis/array-api-tests,array-api-tests,core,,{},,,26,,,,,1,False,3,,
+22,quantity-dev/quantity-array,quantity-array,utility,quantity-array,{},,,5,https://pypi.org/project/quantity-array,21.0,21.0,,1,False,3,,

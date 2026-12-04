@@ -1,9 +1,9 @@
-## 📉 Trending Down
+## 📈 Trending Up
 
-_Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
+_Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="{}">array-api-strict</a></b> (🥉6 · 📉) - <code>❗Unlicensed</code>
-- <b><a href="{}">types-array-api</a></b> (🥇4 · 📉) - <code>❗Unlicensed</code>
-- <b><a href="{}">array-api-negative-index</a></b> (🥈3 · 📉) - <code>❗Unlicensed</code>
-- <b><a href="{}">Array API standard</a></b> (🥇2 · 📉) - <code>❗Unlicensed</code>
-- <b><a href="{}">numpy-flint-arb</a></b> (📉) - <code>❗Unlicensed</code> <code>Verified</code> <code>Multiprecision</code>
+- <b><a href="{}">Dask</a></b> (🥈18 · 📈) - <code>❗Unlicensed</code> <code>Non-CPU</code>
+- <b><a href="{}">xarray</a></b> (🥇16 · 📈) - <code>❗Unlicensed</code>
+- <b><a href="{}">CuPy</a></b> (🥉12 · 📈) - <code>❗Unlicensed</code> <code>Non-CPU</code>
+- <b><a href="{}">sparse</a></b> (🥉12 · 📈) - <code>❗Unlicensed</code>
+- <b><a href="{}">ragged</a></b> (🥈8 · 📈) - <code>❗Unlicensed</code>
